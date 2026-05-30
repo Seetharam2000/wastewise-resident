@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "448086424376",
+    "firebase_url": "https://wastewise-prod-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "wastewise-prod",
+    "storage_bucket": "wastewise-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448086424376:android:51d587f908b15b76431fcd",
+        "android_client_info": {
+          "package_name": "com.example.wastewise_resident"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNs05WYzcJ1qp7CHpcQs4wPUuHVdsPUgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448086424376:android:b0df168b50838956431fcd",
+        "android_client_info": {
+          "package_name": "com.example.wastewise_worker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNs05WYzcJ1qp7CHpcQs4wPUuHVdsPUgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
