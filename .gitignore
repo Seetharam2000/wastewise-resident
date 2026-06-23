@@ -1,0 +1,80 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Firebase & Google Services (SENSITIVE)
+google-services.json
+firebase_options.dart
+.firebaserc
+firestore-debug.log
+firebase-debug.log
+*-debug.log
+
+# Razorpay & Backend secrets
+functions/.env
+.env
+*.env
+functions/serviceAccountKey.json
+
+# Android signing keys
+*.jks
+*.keystore
+key.properties
+android/key.properties
+
+# Node modules
+functions/node_modules/
+node_modules/
+
+wastewise_resident/android/app/build/
+wastewise_resident/build/
+/wastewise_resident/android/app/build/
+
+**/build/
+android/app/build/
+*.apk
+
+**/build/
+android/app/build/
+*.apk

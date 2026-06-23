@@ -1,0 +1,56 @@
+name: wastewise_resident
+description: "A new Flutter project for WasteWise Resident."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Map & Location Services
+  flutter_map: ^8.2.1
+  latlong2: ^0.9.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+
+  # Firebase Ecosystem
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  firebase_messaging: ^15.0.0
+  firebase_storage: ^12.0.0
+
+  # Core Utilities & Routing
+  go_router: ^14.0.0
+  shared_preferences: ^2.5.5
+  intl: ^0.20.2
+
+  # UI Components & Animations
+  table_calendar: ^3.1.2
+  image_picker: ^1.1.2
+  animate_do: ^3.3.4
+  lottie: ^3.1.2
+  flutter_svg: ^2.0.10
+  http: ^1.6.0
+  cupertino_icons: ^1.0.8
+
+  # Payment Gateway Integration
+  razorpay_flutter: ^1.4.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/image_9a0139.webp
+    - assets/images/background.jpg
